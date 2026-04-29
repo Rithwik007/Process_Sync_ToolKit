@@ -822,7 +822,7 @@ body {
    ============================================================ */
 .commentary-overlay {
   position: fixed;
-  bottom: 30px;
+  bottom: 120px;
   left: 30px;
   z-index: 1000;
   width: 420px;
